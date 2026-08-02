@@ -1,0 +1,17 @@
+name = "Engineer Alt Selection FIXED"
+version = 1
+copyright = ""
+description = "Hold Shift+Alt to select engineers only, fixed issue where units would get deselected when they died if holding shift. Credit to 4z0t for original."
+author = "Creed"
+url = ""
+uid = "engineer-alt-selection-fixed"
+icon = "/mods/EngineerAltSelect/icon.png"
+selectable = true
+enabled = true
+exclusive = false
+ui_only = true
+requires = {}
+requiresNames = {}
+conflicts = {}
+before = {}
+after = {}
