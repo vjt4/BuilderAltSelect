@@ -1,5 +1,5 @@
 name = "BuilderAltSelect"
-version = 2
+version = 3
 copyright = ""
 description = [[
 Hold Shift+Alt to select engineers only or Shift+Ctrl to select factories only. 
@@ -7,7 +7,7 @@ Does not select ACU or combatant SACUS.
 ]]
 url = ""
 author = "HotCheese"
-uid = "builder-alt-select-v2"
+uid = "builder-alt-select-v3"
 icon = "/mods/BuilderAltSelect/icon.png"
 selectable = true
 enabled = true
